@@ -1,5 +1,6 @@
 # Blockchain-based Credential Verification System
 
+
 Designed and implemented a decentralized application using Solidity, Truffle, and Ganache to securely issue and verify academic certificates.
 
 - Start Ganache (local blockchain).
